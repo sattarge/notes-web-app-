@@ -1,0 +1,67 @@
+
+* {
+   margin: 0%;
+   padding: 0%;
+   box-sizing: border-box;
+}
+
+body {
+   height: 100vh;
+   background-size: 900%;
+   overflow-y: scroll;
+   background-image: conic-gradient(rgb(63, 58, 58, .7), rgb(132, 77, 77, .7), rgb(157, 18, 18, .6), rgb(234, 125, 91, .5), rgb(146, 59, 4, .8), rgb(171, 24, 66, .7), rgb(63, 58, 58, .7));
+   animation: spin 10s linear infinite;
+}
+
+@keyframes spin {
+   0% {
+      background-position: 0% 50%;
+   }
+
+   50% {
+      background-position: 100% 50%;
+   }
+
+   100% {
+      background-position: 0% 50%;
+
+   }
+}
+
+.container {
+   min-height: 90vh;
+   min-width: 50vh;
+   backdrop-filter: blur(10px);
+   -webkit-backdrop-filter: blur(10px);
+   margin: 20px 0px 0px 20px;
+   padding: 20px;
+   gap: 30px;
+   flex-direction: column;
+   display: flex;
+}
+
+
+.inputBox {
+   outline: none;
+   box-shadow:  0 5px 10px rgb(65, 34, 34);
+   height: 35vh;
+   height: 35vh;
+   background-color: white;
+   border-radius: 12px;
+   padding: 20px 10px;
+   overflow-y: hidden;
+   position: relative;
+   margin: 20px;
+}
+::-webkit-scrollbar-thumb{
+   background: linear-gradient(rgb(120, 54, 54),rgb(205, 66, 66));
+   backdrop-filter: blur(10px);
+   -webkit-backdrop-filter: blur(10px);
+}
+
+.inputBox img {
+   position: absolute;
+   bottom: 10px;
+   right: 16px;
+   cursor: pointer;
+}
